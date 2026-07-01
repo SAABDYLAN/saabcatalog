@@ -1,0 +1,262 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SAAB | Aeronautical Heritage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Hanken+Grotesk:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#c4c6d1",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#e1e3e3",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#181c1e",
+                    "background": "#fcf9f8",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-highest": "#e5e2e1",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "primary-fixed": "#dae2ff",
+                    "primary-container": "#00235e",
+                    "secondary-fixed-dim": "#c4c7c9",
+                    "tertiary-container": "#252728",
+                    "on-surface": "#1c1b1b",
+                    "surface-dim": "#dcd9d9",
+                    "on-tertiary-container": "#8c8e8e",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#313030",
+                    "surface": "#fcf9f8",
+                    "on-background": "#1c1b1b",
+                    "tertiary": "#101313",
+                    "secondary": "#5b5f61",
+                    "tertiary-fixed-dim": "#c5c7c7",
+                    "on-surface-variant": "#444650",
+                    "on-secondary-container": "#5f6365",
+                    "surface-container-low": "#f6f3f2",
+                    "on-primary-fixed-variant": "#2b4480",
+                    "surface-container-high": "#eae7e7",
+                    "secondary-container": "#dde0e2",
+                    "inverse-primary": "#b1c5ff",
+                    "on-primary-fixed": "#001847",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#434749",
+                    "on-primary-container": "#748ccd",
+                    "primary": "#001034",
+                    "surface-container": "#f0eded",
+                    "surface-variant": "#e5e2e1",
+                    "on-tertiary-fixed": "#191c1c",
+                    "surface-tint": "#445c99",
+                    "error": "#ba1a1a",
+                    "inverse-on-surface": "#f3f0ef",
+                    "outline": "#757781",
+                    "secondary-fixed": "#e0e3e5",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#fcf9f8",
+                    "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "section-gap": "120px",
+                    "margin-mobile": "20px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "headline-lg": ["Manrope"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-xl": ["Manrope"],
+                    "headline-xl-mobile": ["Manrope"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-xl-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-outline-thin {
+            -webkit-text-stroke: 1px rgba(0, 16, 52, 0.2);
+            color: transparent;
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(252, 249, 248, 1) 0%, rgba(252, 249, 248, 0.8) 40%, rgba(252, 249, 248, 0) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-secondary-container h-20 transition-all duration-300" id="main-nav">
+<div class="max-w-container-max mx-auto px-margin-desktop flex items-center justify-between h-full">
+<div class="flex items-center gap-6">
+<button class="cursor-pointer active:opacity-70 text-primary" onclick="toggleDrawer()">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="font-headline-lg text-headline-lg tracking-widest font-bold text-primary">SAAB</div>
+</div>
+<nav class="hidden md:flex gap-10">
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary py-1" href="#">Models</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-200 py-1" href="#">Heritage</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-200 py-1" href="#">Innovation</a>
+
+</nav>
+<div class="flex items-center gap-6">
+<button class="cursor-pointer active:opacity-70 text-primary">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Navigation Drawer -->
+<div class="fixed inset-0 bg-black/20 backdrop-blur-sm z-[55] hidden opacity-0 transition-opacity duration-300" id="drawer-overlay" onclick="toggleDrawer()"></div>
+<aside class="fixed inset-y-0 left-0 z-[60] h-full w-80 bg-surface shadow-sm -translate-x-full transition-transform duration-300 ease-in-out" id="nav-drawer">
+<div class="p-8 h-full flex flex-col bg-surface-container-low">
+<div class="mb-12 flex justify-between items-center">
+<div class="font-headline-lg text-headline-lg text-primary font-bold">SAAB</div>
+<button class="text-secondary" onclick="toggleDrawer()"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="mb-6 px-4">
+<h3 class="font-label-caps text-label-caps text-secondary uppercase tracking-widest mb-4">Aeronautical Heritage</h3>
+</div>
+<nav class="space-y-2 flex-grow">
+<a class="flex items-center gap-4 px-4 py-3 bg-secondary-container text-on-secondary-container font-bold rounded-full transition-all" href="#">
+<span class="material-symbols-outlined">directions_car</span>
+<span class="font-body-md text-body-md">Models</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-all" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-body-md text-body-md">Heritage</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-all" href="#">
+<span class="material-symbols-outlined">lightbulb</span>
+<span class="font-body-md text-body-md">Innovation</span>
+</a>
+
+</nav>
+<div class="mt-auto pt-8 border-t border-secondary-container">
+<p class="font-label-caps text-label-caps text-secondary-fixed-variant">TROLLHÄTTAN, SWEDEN</p>
+</div>
+</div>
+</aside>
+<main class="mt-20">
+<!-- Hero Section -->
+<section class="relative h-[90vh] min-h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic, high-key shot of a classic black Saab 900 Turbo parked on a minimalist Swedish coastal road during the blue hour. The car's iconic silhouette is sharp against a soft, desaturated background of misty ocean and granite rocks. The lighting is cold and precise, emphasizing the vehicle's aerodynamic curves. The overall mood is one of intellectual luxury and timeless Scandinavian engineering." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBED3OI-D44vvSe6Ld3ikOL03jwQVO5igTWqHEuq4mVref4Ebitvj_kSY6O-c29jHFnl7HJPISxc8ihZZ7893y3MbcUgmhoKEEhH3_4LAVVe8Qa4gDLa0OI8p386o01IWb0h5CIYShFkS-yRxz7oHsEraL98M3saSlkMCC6wa1BY-4Wl1enGmwfwEpgE8ProOcdSOWNrhQ6K_uXv6Poi-BSYGHIW9zttok0VVbMN_SRAheBY0otM0Mm')"></div>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-desktop w-full">
+<div class="max-w-2xl">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">LEGACY IN MOTION</span>
+<h1 class="font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary mb-6 leading-tight">Born From Jets.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">Experience the legacy of Trollhättan's engineering. From pioneering aerodynamics to world-first safety innovations, explore the evolution of the Saab spirit.</p>
+<div class="flex flex-wrap gap-4">
+<a href="{{DATA:SCREEN:SCREEN_9}}" class="px-8 py-4 bg-primary text-on-primary font-label-caps text-label-caps rounded-lg hover:opacity-90 transition-opacity inline-block">EXPLORE SAAB</a>
+<button class="px-8 py-4 border border-outline text-primary font-label-caps text-label-caps rounded-lg hover:bg-surface-container-low transition-colors">WATCH FILM</button>
+</div>
+</div>
+</div>
+<!-- Technical Floating Spec -->
+<div class="absolute bottom-12 right-margin-desktop hidden lg:block bg-white/40 backdrop-blur-md p-8 border border-white/20 rounded-lg max-w-xs">
+<div class="flex justify-between mb-4 border-b border-primary/10 pb-2">
+<span class="font-label-caps text-label-caps text-primary/60">ENGINE</span>
+<span class="font-body-md text-body-md font-bold">2.0L TURBO</span>
+</div>
+<div class="flex justify-between mb-4 border-b border-primary/10 pb-2">
+<span class="font-label-caps text-label-caps text-primary/60">POWER</span>
+<span class="font-body-md text-body-md font-bold">175 BHP</span>
+</div>
+<div class="flex justify-between">
+<span class="font-label-caps text-label-caps text-primary/60">MAX SPEED</span>
+<span class="font-body-md text-body-md font-bold">210 KM/H</span>
+</div>
+</div>
+</section>
+<!-- Categories Section -->
+
+<!-- Technical Innovation Section -->
+
+<!-- Newsletter / CTA -->
+
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary text-on-tertiary py-section-gap border-t border-on-tertiary-fixed-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-16">
+<div>
+<div class="font-headline-lg text-headline-lg text-on-tertiary font-bold tracking-widest mb-4">SAAB</div>
+<p class="max-w-xs text-on-tertiary-fixed-variant font-body-md">Honoring the heritage of Svenska Aeroplan Aktiebolaget. Driven by Swedish ingenuity.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12">
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-label-caps text-on-tertiary">EXPLORE</h5>
+<a class="text-on-tertiary-fixed-variant hover:text-on-tertiary transition-colors" href="#">The Aero Legacy</a>
+<a class="text-on-tertiary-fixed-variant hover:text-on-tertiary transition-colors" href="#">Trollhättan Factory</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-label-caps text-on-tertiary">INNOVATION</h5>
+<a class="text-on-tertiary-fixed-variant hover:text-on-tertiary transition-colors" href="#">Safety Innovations</a>
+<a class="text-on-tertiary-fixed-variant hover:text-on-tertiary transition-colors" href="#">Performance</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-label-caps text-on-tertiary">SUPPORT</h5>
+<a class="text-on-tertiary-fixed-variant hover:text-on-tertiary transition-colors" href="#">Contact</a>
+<a class="text-on-tertiary-fixed-variant hover:text-on-tertiary transition-colors" href="#">Owners Manuals</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-label-caps text-on-tertiary">SOCIAL</h5>
+<a class="text-on-tertiary-fixed-variant hover:text-on-tertiary transition-colors" href="#">Instagram</a>
+<a class="text-on-tertiary-fixed-variant hover:text-on-tertiary transition-colors" href="#">YouTube</a>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 border-t border-on-tertiary-fixed-variant pt-12">
+<p class="font-label-caps text-label-caps text-on-tertiary-fixed-variant">© 2024 SAAB AUTOMOTIVE HERITAGE. FORM FOLLOWS FUNCTION.</p>
+<div class="flex gap-6">
+<a class="font-label-caps text-label-caps text-on-tertiary underline" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-on-tertiary underline" href="#">Terms of Use</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        function toggleDrawer() {
+            const drawer = document.getElementById('nav-drawer');
+            const overlay = document.getElementById('drawer-overlay');
+            const isHidden = drawer.classList.contains('-translate-x-full');
+            
+            if (isHidden) {
+                drawer.classList.remove('-translate-x-full');
+                overlay.classList.remove('hidden');
+                setTimeout(() => overlay.classList.add('opacity-100'), 10);
+                document.body.style.overflow = 'hidden';
+            } else {
+                drawer.classList.add('-translate-x-full');
+                overlay.classList.remove('opacity-10</script>
+
+
+
+</body></html>
